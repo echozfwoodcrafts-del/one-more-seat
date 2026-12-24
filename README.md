@@ -48,6 +48,10 @@ CINEMA_BRIDGE="$PWD/together/example.py" node server.mjs
 
 可选片库使用 Jellyfin，按需在服务器环境中设置 JELLYFIN_URL 和 JELLYFIN_TOKEN。勿在仓库内保存密钥。空片库不影响本地播放。
 
+## 想接入网盘？
+
+请看 [OpenList 与夸克网盘接入指南](docs/openlist.md)，包含扫码授权注意事项、片库与选集、拖动播放测试，以及可以交给 AI 搭档的开发任务。公开版尚未内置网盘连接器。
+
 ## 隐私与清理
 
 - 服务仅监听本机，不带公网登录系统。请勿映射到公网。使用个人电脑和独立浏览器账号。
