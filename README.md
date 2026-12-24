@@ -64,3 +64,7 @@ npm start
 ```
 
 界面在 cloud/ui，后端使用 Node 内置模块。Vue 的许可见 THIRD-PARTY-VUE.txt。示例仓库不提供影片、字幕或第三方字体。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)，欢迎修改和分享。分发代码时请保留版权声明和许可文本。随附的 Vue 许可见 [THIRD-PARTY-VUE.txt](THIRD-PARTY-VUE.txt)。
