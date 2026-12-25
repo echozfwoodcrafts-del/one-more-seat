@@ -1,22 +1,26 @@
-MIT License
+多留一个座位 · 非商业使用许可 1.0
+One More Seat Noncommercial License 1.0
 
 Copyright (c) 2026 One More Seat contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. 本许可适用于随附此许可的版本中，权利人有权授权的项目代码、文档及原创素材（下称“本作品”）。第三方组件及素材遵循各自的许可。此前已按 MIT 许可发布的内容仍可依照原许可使用。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. 在遵守本许可的条件下，权利人免费授予你全球范围内、非独占的权利，仅为非商业目的使用、运行、复制、修改、展示、托管和分享本作品及其修改版。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. 未经相关权利人事先书面授权，禁止将本作品的全部或部分、原版或修改版用于商业目的。商业目的包括为获取直接或间接商业利益或报酬而使用，例如销售副本、收费代部署、付费托管、会员或广告变现、集成到商业产品或服务中，以及用于企业商业运营。免费提供给最终用户不当然意味着非商业使用。
 
+4. 分享原版或修改版时，须保留版权声明、完整许可文本和适用的第三方声明，注明所作修改，并在本许可下继续提供本作品及其修改版。不得向他人授予本许可未授予的商业使用权。
+
+5. 未明确授予的权利由权利人保留。本许可不限制适用法律赋予你的权利。在法律允许的范围内，本作品按现状提供，不附带任何明示或默示担保，权利人不承担因使用本作品而产生的损失或责任。
+
+English translation. The Chinese text controls in case of inconsistency.
+
+1. This license covers the project code, documentation and original assets that the rights holders may license in versions accompanied by this license (the Work). Third-party components and assets remain under their own licenses. Material previously released under MIT remains available under those terms.
+
+2. Subject to these terms, the rights holders grant you a free, worldwide, nonexclusive right to use, run, copy, modify, display, host and share the Work and modified versions solely for noncommercial purposes.
+
+3. Commercial use of all or part of the Work, with or without modifications, requires prior written permission from the relevant rights holders. Commercial use includes use for direct or indirect commercial advantage or compensation, such as selling copies, paid deployment or hosting, monetization through subscriptions or advertising, integration into commercial products or services, and use in commercial business operations. Free access for end users does not by itself make a use noncommercial.
+
+4. When sharing the Work or a modified version, retain copyright notices, this entire license and applicable third-party notices. Identify your changes and provide the Work and modified versions under this license. You may not grant commercial rights withheld by this license.
+
+5. All rights not expressly granted are reserved. This license does not limit your statutory rights. To the extent permitted by law, the Work is provided as is, without express or implied warranties, and the rights holders disclaim liability for losses arising from its use.
